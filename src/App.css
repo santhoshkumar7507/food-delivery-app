@@ -1,0 +1,9 @@
+.app-root { min-height: 100vh; display: flex; flex-direction: column; }
+
+
+/* small utility */
+.btn { background: #ff6b6b; color: #fff; padding: 8px 12px; border: none; border-radius: 8px; cursor: pointer; }
+.btn:active { transform: translateY(1px); }
+
+
+/* page container spacing handled in index.css -> .container */
